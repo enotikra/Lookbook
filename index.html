@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Lookbook</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Zen+Maru+Gothic:wght@500&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="header-left">
+                <button type="button" class="icon-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="drawer">☰</button>
+                <h1 id="title">My closet</h1>
+            </div>
+            <div id="action"></div>
+        </header>
+        <main id="screen"></main>
+    </div>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="drawer" id="drawer" aria-label="Menu" hidden>
+        <div class="drawer-head">
+            <h2>Menu</h2>
+            <button type="button" class="icon-btn" id="close-menu-btn" aria-label="Close menu">✕</button>
+        </div>
+        <div class="drawer-list">
+            <button type="button" id="menu-backup">Download backup (.json)</button>
+            <button type="button" id="menu-restore">Restore backup (.json)</button>
+        </div>
+        <p class="note">Your closet is saved only in this browser. Download a backup now and then.</p>
+    </aside>
+
+    <nav id="nav"></nav>
+    <dialog id="dlg"></dialog>
+    <input type="file" id="restore" accept=".json,application/json" hidden>
+
+    <script src="app.js"></script>
+    <script src="stars.js"></script>
+</body>
+
+</html>

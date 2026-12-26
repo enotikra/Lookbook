@@ -1,0 +1,16 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Legacy Python / local DB leftovers (якщо лишилися в папці)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+closet.db
+backups/
